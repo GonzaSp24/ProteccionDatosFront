@@ -1,11 +1,12 @@
 import HomeView from "./HomeView";
 
-const Home = () => {
+const Home = () =>{
 
-    return (
-        <HomeView />
+    return(
+        <HomeView
+        
+        />
     )
-
 }
 
 export default Home

@@ -1,9 +1,10 @@
-import { createContext, useState, useEffect, useContext } from "react";
+import { createContext, useContext, useEffect, useState } from "react";
+
 import axios from 'axios';
 
 export const UserContext = createContext();
 
-const BASE_URL = 'http://localhost:3000/usuarios'
+const BASE_URL = 'http://localhost:3000/api/users'
 
 export const UserProvider = ({ children }) => {
     const [users, setUsers] = useState([]);
